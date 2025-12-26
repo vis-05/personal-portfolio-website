@@ -1,16 +1,83 @@
-# React + Vite
+## 🌐 Interactive MacOS Terminal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, macOS terminal-inspired portfolio web application built using Vite, where users explore personal, academic, and technical details by running terminal-style commands. The interface mimics a real command-line environment, offering a clean, minimal, and engaging way to present information such as background, skills, and projects. The application is lightweight, fast to load, and designed for both usability and visual clarity.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Overview
 
-## React Compiler
+This project is a frontend portfolio application designed to replicate the look and feel of a macOS terminal. Built with Vite, it leverages a fast development server and an optimized production build to deliver smooth performance and quick load times. Users interact with the interface by typing predefined commands (such as help, whoami, and related commands) to navigate through different sections of the portfolio.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application emphasizes a simple and modular structure, efficient asset handling, and a responsive layout to ensure consistency across devices. It is deployed on Vercel, enabling reliable production hosting and automatic redeployment on updates to the main branch.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+-	Fast and efficient builds using Vite
+-	Responsive and clean user interface
+-	Optimized production output
+-	Simple and organized project structure
+-	Minimal configuration for deployment
+-	Suitable for demonstrations and personal projects
+
+---
+
+## 🛠️ Tech Stack
+
+-	Frontend: HTML, CSS, JavaScript
+-	Build Tool: Vite
+-	Package Manager: npm
+-	Deployment: Vercel
+
+---
+
+## 📂 Project Structure
+
+```text
+project-root/
+├── public/                 # Static assets (favicon)
+├── src/                    # Application source code
+├── index.html              # Main HTML entry point
+├── package.json            # Dependencies and scripts
+├── package-lock.json       # Dependency lock file
+├── vite.config.js          # Vite configuration
+├── tailwind.config.js      # Tailwind CSS configuration
+├── postcss.config.js       # PostCSS configuration
+├── eslint.config.js        # ESLint configuration
+```
+
+---
+
+## ⚙️ Running the Project Locally
+
+##### Clone the repository
+```bash
+git clone https://github.com/vis-05/portfolio.git
+```
+##### Navigate to the project directory
+```bash
+cd portfolio
+```
+##### Install dependencies
+```bash
+npm install
+```
+##### Start the development server
+```bash
+npm run dev
+```
+
+---
+
+## 🌍 Deployment
+
+This project is deployed using Vercel. Any updates pushed to the main branch automatically trigger a new deployment.
+
+---
+
+## 📄 License
+
+This project is intended for personal and educational use.
+
+---
