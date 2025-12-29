@@ -187,7 +187,7 @@ const TerminalPortfolio = () => {
               <div>• Reduced training time by 18% through GPU pipeline optimization</div>
               <div className="text-green-400 text-sm mt-1">
                 <a href="https://pneumo-ai-smoky.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:underline"> <u>View Deployment</u></a>
-            </div>
+              </div>
             </div>
           </div>
         </div>
@@ -208,6 +208,9 @@ const TerminalPortfolio = () => {
               <div>• Designed hybrid RF + KNN model achieving 99.9% classification accuracy with PCA and GAN-based balancing</div>
               <div>• Applied SHAP and LIME for explainability, reducing false positives by 15% and improving analyst trust</div>
               <div>• Deployed real-time threat monitoring dashboard with alerting for abnormal behavior investigation</div>
+              <div className="text-green-400 text-sm mt-1">
+                <a href="https://netguard-ai-six.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:underline"> <u>View Deployment</u></a>
+              </div>
             </div>
             <div className="text-yellow-400 text-sm mt-2">
               Technologies: Python, Random Forest, KNN, SHAP, LIME, PCA, GAN
